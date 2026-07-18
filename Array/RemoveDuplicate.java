@@ -36,5 +36,6 @@ public class RemoveDuplicate {
         for (int i = 0; i < n; i++) {
             System.out.print(arr[i] + " ");
         }
+        sc.close();
     }
 }
