@@ -1,22 +1,27 @@
 public class EvenDigit {
     public static void main(String[] args) {
-        int[] arr = {12, 345, 2, 6, 7896};
+        int[] nums = {12, 345, 2, 6, 7896};
+        int result = findNumber(nums);
+        System.out.println("Count of numbers with even number of digits: " + result);
 
-        System.out.println("Array elements with even number of digits:");
-        for (int num : arr) {
-            if (hasEvenNumberOfDigits(num)) {
-                System.out.print(num + " ");
+    }    
+    static int findNumber(int[] nums){
+        int count = 0;
+        for(int num:nums){
+            if(even(num)){
+                count++;
             }
         }
+        return count;   
     }
-
-    private static boolean hasEvenNumberOfDigits(int num) {
-        int count = 0;
-        while (num != 0) {
-            num /= 10;
-            count++;
+    static boolean even(int num){
+        int numberOfDigits = digits(num);
+        return numberOfDigits % 2 == 0;
+    }
+    static int digits(int num){
+        if(num<0){
+            num = num * -1;
         }
-        return count % 2 == 0;
+        return (int)(Math.log10(num)) + 1;
     }
-    
 }
