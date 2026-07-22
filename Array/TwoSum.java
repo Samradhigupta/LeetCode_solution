@@ -14,7 +14,8 @@ public class TwoSum {
         for(int i = 0; i<arr.length;i++){
 
             for(int j = i ; j<arr.length;j++){
-                if (arr[i]+arr[j]==9) {
+                if (arr[i]+arr[j]==9) {    
+                    
                     System.out.println("the sum of two index are:");
                     System.out.println("[ "+ i +", "+ j+ " ]");
                     
